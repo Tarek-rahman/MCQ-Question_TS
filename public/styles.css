@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #c6c6c6;
+}
+
+.qurstion {
+  width: 50%;
+  background-color: #fff;
+  border-radius: 5px;
+  overflow: hidden;
+  padding-top: 25px;
+}
+.qurstion h2 {
+  text-align: center;
+  font-size: 35px;
+  padding: 0 30px;
+  margin-bottom: 40px;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 17px;
+}
+.form input {
+  color: #070786;
+  cursor: pointer;
+}
+.checkDiv {
+  padding: 0 30px;
+}
+.submitDiv .submit {
+  width: 100%;
+  padding: 10px;
+  cursor: pointer;
+  text-align: center;
+  color: #fff;
+  background-color: #070786;
+  border: none;
+  margin-top: 30px;
+}
+.submitDiv .submit:active {
+  transform: scale(0.9);
+}
+.reload {
+  width: 100%;
+  padding: 10px;
+  cursor: pointer;
+  text-align: center;
+  color: #fff;
+  background-color: #070786;
+  border: none;
+}
+.reload:active {
+  transform: scale(0.9);
+}
